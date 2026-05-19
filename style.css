@@ -1,0 +1,35 @@
+.product {
+    width: 400px;
+    padding: 30px;
+    border: 3px solid darkblue;
+    background-color: #e8e8ea;
+    display: flex;
+    align-items: center;
+    
+}
+
+.main_text {
+    font-size: 28px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.main_text p {
+    margin: 0;
+}
+
+img {
+    width: 200px;
+    border: 2px solid #b0b0b2;
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+.main_text:hover {
+    transform: scale(1.1);
+    
+}
